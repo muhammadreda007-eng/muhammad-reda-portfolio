@@ -195,7 +195,7 @@ function HeroSection() {
             >
               <div className="w-full h-full rounded-full bg-black overflow-hidden">
                 <img
-                  src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400"
+                  src="/profile.png"
                   alt="Muhammad Reda - Marketing Specialist"
                   className="w-full h-full object-cover"
                 />
@@ -213,7 +213,7 @@ function HeroSection() {
           transition={{ duration: 0.8, delay: 0.4 }}
         >
           <p className="text-gold-500 text-sm md:text-base tracking-[0.3em] uppercase mb-4 font-medium">
-            Marketing Specialist
+            Marketing Specialist - Marketer
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-bold mb-6">
             <span className="text-white">Muhammad </span>
@@ -228,11 +228,14 @@ function HeroSection() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="mb-8"
         >
-          <p className="text-2xl md:text-3xl lg:text-4xl font-display text-gray-300 mb-4">
-            Growth Strategist
+          <p className="text-gold-500 text-sm md:text-base tracking-[0.3em] uppercase mb-4 font-medium">
+           Digital Marketing • Content Strategy • Social Media
           </p>
-          <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-            Helping brands grow through strategic marketing, content creation, and performance-driven campaigns.
+
+          <p className="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+           I help brands grow through content strategy, social media management,
+           performance marketing, creative campaigns, and data-driven decisions
+           that turn attention into real business results.
           </p>
         </motion.div>
 
@@ -320,9 +323,9 @@ function AboutSection() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   const stats = [
-    { value: 4, suffix: '+', label: 'Major Brands Managed', icon: Award },
-    { value: 100, suffix: '+', label: 'Content Pieces Produced', icon: FileText },
-    { value: 20, suffix: '+', label: 'Marketing Campaigns', icon: Target },
+    { value: 11, suffix: '+', label: 'Major Brands Managed', icon: Award },
+    { value: 3000, suffix: '+', label: 'Content Pieces Produced', icon: FileText },
+    { value: 60, suffix: '+', label: 'Marketing Campaigns', icon: Target },
   ];
 
   return (
@@ -353,7 +356,7 @@ function AboutSection() {
               >
                 <div className="w-full max-w-md mx-auto aspect-[4/5] rounded-3xl overflow-hidden glass p-2">
                   <img
-                    src="https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    src="/about.png"
                     alt="Muhammad Reda - Marketing Specialist"
                     className="w-full h-full object-cover rounded-2xl"
                   />
@@ -373,7 +376,7 @@ function AboutSection() {
                     <Award className="w-5 h-5 text-gold-500" />
                   </div>
                   <div>
-                    <p className="text-2xl font-display font-bold text-white">4+</p>
+                    <p className="text-2xl font-display font-bold text-white">11+</p>
                     <p className="text-xs text-gray-400">Brands Managed</p>
                   </div>
                 </div>
@@ -390,7 +393,7 @@ function AboutSection() {
                     <FileText className="w-5 h-5 text-gold-500" />
                   </div>
                   <div>
-                    <p className="text-2xl font-display font-bold text-white">100+</p>
+                    <p className="text-2xl font-display font-bold text-white">3000+</p>
                     <p className="text-xs text-gray-400">Content Pieces</p>
                   </div>
                 </div>
@@ -419,16 +422,17 @@ function AboutSection() {
             </h2>
 
             <p className="text-gray-400 text-lg leading-relaxed mb-6">
-              I&apos;m a professional marketing specialist with extensive experience in
+              I'm Muhammad Reda, a Marketing Specialist with hands-on experience in 
               <span className="text-gold-400"> content strategy</span>,
               <span className="text-gold-400"> social media management</span>,
               <span className="text-gold-400"> campaign planning</span>,
               <span className="text-gold-400"> market analysis</span>, and
               <span className="text-gold-400"> brand growth</span>.
+              I've worked with brands across automotive, restaurants, cafes, and lifestyle sectors, helping them build stronger digital presence, attract customers, and achieve measurable results through creative and data-driven marketing.
             </p>
 
             <p className="text-gray-500 leading-relaxed mb-8">
-              My approach combines data-driven insights with creative storytelling to help brands connect with their audience and achieve measurable results. I believe in building long-term partnerships and delivering value at every touchpoint.
+             My focus is creating marketing systems that combine strong content, audience engagement, and performance analysis to turn business goals into sustainable growth.
             </p>
 
             {/* Additional Stats */}
@@ -568,43 +572,140 @@ function ServicesSection() {
 function CaseStudiesSection() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
-
+  const [selectedProject, setSelectedProject] = useState<any | null>(null);
+  
   const projects = [
     {
-      title: 'Al Captain Cars',
+      title: 'El Koptan Cars',
       category: 'Marketing Strategy',
-      tags: ['Content Planning', 'Brand Growth'],
-      challenge: 'Needed to establish digital presence and attract qualified leads in a competitive automotive market.',
-      solution: 'Developed a comprehensive content strategy showcasing inventory and building trust through educational content.',
-      results: '300% increase in qualified leads and established market position.',
-      image: 'https://images.pexels.com/photos/3806289/pexels-photo-3806289.jpeg?auto=compress&cs=tinysrgb&w=800',
+      tags: ['Content Planning', 'Brand Growth', 'Social Media Management'],
+      challenge: 'The brand needed a stronger digital presence and a more consistent content system to attract car buyers and build trust online.',
+      solution: 'Created a content-driven marketing approach focused on car showcases, offers, reels, captions, and audience engagement.',
+      results: 'Improved brand visibility, stronger social media presence, and better customer interest through consistent automotive content & 300% increase in qualified leads and established market position.',
+      image: '/landscapeelkoptan.png',
+      gallery: [
+
+      ],
     },
     {
-      title: 'Soul Cafe',
-      category: 'Brand Positioning',
+      title: 'Soul Cafe & Restaurant',
+      category: 'Luxury Brand Positioning',
       tags: ['Content Creation', 'Audience Engagement'],
-      challenge: 'New luxury cafe needed to attract premium clientele and build brand awareness.',
-      solution: 'Created sophisticated visual identity and content showcasing the unique atmosphere and offerings.',
-      results: 'Built strong social following and established as premium destination.',
-      image: 'https://images.pexels.com/photos/1417836/pexels-photo-1417836.jpeg?auto=compress&cs=tinysrgb&w=800',
-    },
-    {
-      title: 'Khayal Cafe',
-      category: 'Campaign Management',
-      tags: ['Creative Direction', 'Social Growth'],
-      challenge: 'Local cafe looking to expand reach and increase foot traffic.',
-      solution: 'Launched targeted social campaigns with compelling visuals and community engagement.',
-      results: '250% increase in social engagement and significant foot traffic growth.',
-      image: 'https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=800',
+      challenge: 'Soul needed to build a premium digital presence that reflects the place’s elegant atmosphere, attracts the right audience, and makes the brand feel memorable from the first impression.',
+      solution: 'Developed a refined content direction focused on visual storytelling, lifestyle-driven posts, engaging captions, reels ideas, and consistent brand communication that highlights the cafe experience, ambience, and customer feeling.',
+      results: 'Strengthened Soul’s online identity, improved audience engagement, and positioned the brand as a premium cafe destination with a more polished and recognizable social media presence, Built strong social following and established as premium destination.',
+      image: '/soullogo.jpg',
+      gallery: [
+
+      ],
     },
     {
       title: 'AGC Auto',
-      category: 'Lead Generation',
-      tags: ['Performance Analysis', 'Conversion Optimization'],
-      challenge: 'Automotive business needing consistent lead flow and improved conversion rates.',
-      solution: 'Implemented data-driven ad campaigns with optimized targeting and landing pages.',
-      results: '400% ROI on ad spend with consistent qualified lead generation.',
-      image: 'https://images.pexels.com/photos/159293/cars-traffic-highway-jam-159293.jpeg?auto=compress&cs=tinysrgb&w=800',
+      category: 'Social Media Revamp',
+      tags: ['Creative Direction', 'Social Growth', 'Automotive Marketing'],
+      challenge: 'AGC Auto needed a complete transformation across its social media presence to better reflect the scale of the showroom, showcase different car categories professionally, and create a stronger digital image that builds trust with potential buyers.',
+      solution: 'Launched targeted social campaigns with compelling visuals and community engagement, Rebuilt the content direction from the ground up through a more organized visual style, stronger car presentation, improved captions, reels ideas, offer-focused content, and a consistent social media structure designed for the automotive market.',
+      results: 'Delivered a stronger and more professional social media presence, improved the way the showroom presents its cars online, and helped AGC Auto communicate with its audience in a clearer, more attractive, and more credible way, 250% increase in social engagement and significant foot traffic growth.',
+      image: '/landscapeagc.png',
+      gallery: [
+
+      ],
+    },
+    {
+      title: 'Dekka Cafe & Restaurant',
+      category: 'Restaurant Marketing',
+      tags: ['Content Creation', 'Social Media Growth'],
+      challenge: 'Dekka needed a stronger and more consistent social media presence that reflects the restaurant’s atmosphere, highlights its food and hospitality experience, and attracts more attention from the right audience.',
+      solution: 'Created a content direction focused on appetizing visuals, engaging captions, reels ideas, lifestyle-driven posts, and consistent brand communication that presents Dekka as a welcoming cafe and restaurant destination.',
+      results: 'Improved the brand’s online presentation, strengthened audience engagement, and helped Dekka appear more professional, active, and memorable across social media.',
+      image: '/landscapedekka.png',
+      gallery: [
+
+      ],
+    },
+    {
+      title: 'EL Ghandour Auto',
+      category: 'Organic TikTok Growth',
+      tags: ['Viral Content', 'Automotive Marketing'],
+      challenge: 'El Ghandour Auto needed a stronger TikTok presence and a content direction capable of breaking through the crowded automotive market without relying on paid promotion.',
+      solution: 'Created and published a highly engaging automotive video designed for organic reach, using a strong hook, clear car presentation, fast-paced editing direction, and platform-native content style tailored for TikTok’s audience behavior.',
+      results: 'Achieved 1.5M organic views in under 24 hours and grew the TikTok account from 420 to 12,500 followers nearly 30x growth with zero paid promotion.',
+      image: '/landscapeghandour.png',
+      gallery: [
+
+      ],
+    },
+    {
+      title: 'RIO Cafe & Restaurant',
+      category: 'Food Content Strategy',
+      tags: ['Menu Storytelling', 'Campaign Content'],
+      challenge: 'RIO had good visual potential, but the content needed a clearer direction to make the menu items feel more desirable, communicate offers better, and turn ordinary food posts into content that makes people stop, crave, and take action.',
+      solution: 'Built a food-focused content approach using appetite-driven visuals, stronger captions, offer-led posts, reels concepts, and content angles that highlight signature dishes, desserts, drinks, and the overall dining mood in a more persuasive way.',
+      results: 'Helped RIO present its food and offers with a stronger commercial impact, making the brand’s content more eye-catching, more clickable, and better suited to drive customer interest through social media.',
+      image: '/landscaperio.png',
+      gallery: [
+
+      ],
+    },
+    {
+      title: 'Mai ElKady Actress',
+      category: 'Actress Social Media Strategy',
+      tags: ['Scene Virality', 'Entertainment Marketing'],
+      challenge: 'Mai ElKady needed a stronger digital strategy that presents her acting work professionally, keeps her accounts active, and turns key scenes from her TV appearances into content that can travel across social platforms, especially TikTok.',
+      solution: 'Built a content direction around her appearances in “Seed El Aqarib” and “Raheel”, focusing on selecting the strongest scenes, repackaging them into platform-friendly reels, improving posting timing, and creating a more professional structure for her social media presence beyond random personal updates.',
+      results: 'Helped push selected scenes into TikTok trend conversations, improved the activity and consistency of her accounts, and positioned her social media as a professional extension of her acting career rather than just regular social profiles.',
+      image: '/landscapemaielkady.png',
+      gallery: [
+
+      ],
+    },
+    {
+      title: 'Kiera Elsabah Actress',
+      category: 'Talent Social Media Management',
+      tags: ['Content Calendar', 'Personal Brand Growth'],
+      challenge: 'Kiera Elsabah needed a complete social media management system that balances acting scenes, advertising campaigns, and personal content without making the accounts feel random or disconnected from her public image as an actress.',
+      solution: 'Managed her content direction across social media by planning when to publish reels from acting scenes, when to highlight commercial campaigns, and when to share personal content, creating a more strategic posting rhythm that keeps the audience engaged while protecting the professional image of the talent.',
+      results: 'Improved the overall structure and consistency of her social media presence, increased account activity and insights, and helped her build a stronger digital image that connects acting work, brand collaborations, and personality in a more professional way.',
+      image: '/kiera.jpg',
+      gallery: [
+
+      ],
+    },
+    {
+      title: 'Tina Nasr Anchor',
+      category: 'TV Personality & Program Marketing',
+      tags: ['Program Promotion', 'X Trend Campaign'],
+      challenge: 'Tina Nasr needed a stronger digital presence that reflects her position as a TV anchor and presenter on Heya TV, while also giving her Ramadan prank show more visibility and conversation across social media during highly competitive Ramadan seasons.',
+      solution: 'Built a content strategy around her TV presence and Ramadan prank show seasons in 2024 and 2025, focusing on selecting the strongest moments, repackaging them into engaging social content, improving posting timing, and creating trend-driven communication designed to push the program into online conversations.',
+      results: 'Helped turn the Ramadan prank show into a trending topic on X, formerly Twitter, strengthened Tina Nasr’s social media presence, and improved her account insights by nearly 5x through more strategic, consistent, and platform-focused content.',
+      image: '/landscapetinanasr.png',
+      gallery: [
+
+      ],
+    },
+    {
+      title: 'Mostafa Fayed - El Koptan’s Founder',
+      category: 'Founder Branding & Campaign Concept',
+      tags: ['Personal Branding', 'Ramadan Campaign'],
+      challenge: 'Mostafa Fayed, owner of El Koptan Cars, needed a stronger personal presence that supports the showroom’s credibility and turns the founder into a trusted automotive figure, while also creating a campaign idea capable of standing out during Ramadan’s highly competitive content season.',
+      solution: 'Developed a founder-led content direction built around trust, automotive knowledge, and direct communication with buyers. I also created the concept of “Ehlam Ma’a El Koptan” Season 1, a Ramadan campaign designed to connect the brand with people emotionally while keeping El Koptan Cars visible throughout the month.',
+      results: 'Strengthened Mostafa Fayed’s personal brand as the face behind El Koptan Cars and helped turn “Ehlam Ma’a El Koptan” Season 1 into a trending Ramadan 2025 campaign, keeping the campaign highly visible and talked about throughout the season.',
+      image: '/mostafafayedlogo.jpg',
+      gallery: [
+
+      ],
+    },
+    {
+      title: 'Warda Cafe & Restaurant',
+      category: 'Brand Identity & Social Growth',
+      tags: ['Visual Identity', 'Live Event Marketing'],
+      challenge: 'Warda had no clear visual identity and the social media presence lacked consistency, while the account also needed to recover from low-quality follower growth that affected real engagement and page insights.',
+      solution: 'Built a new visual direction for the brand through consistent designs, stronger content formats, event-focused communication, and live coverage for performances and gatherings, while improving the quality of the audience by moving away from inactive and fake followers.',
+      results: 'Created a stronger and more recognizable brand identity, increased the account from 19K to 21K real followers, and improved social media insights by nearly 10x through organic content, live event coverage, and healthier audience growth.',
+      image: '/landscapewardacafe.png',
+      gallery: [
+
+      ],
     },
   ];
 
@@ -632,10 +733,11 @@ function CaseStudiesSection() {
           {projects.map((project, index) => (
             <motion.div
               key={project.title}
+              onClick={() => setSelectedProject(project)}
               initial={{ opacity: 0, y: 50 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: index * 0.15 }}
-              className="group relative"
+              className="group relative cursor-pointer"
             >
               <div className="glass rounded-3xl overflow-hidden gold-glow">
                 {/* Project Header */}
@@ -688,6 +790,103 @@ function CaseStudiesSection() {
             </motion.div>
           ))}
         </div>
+         <AnimatePresence>
+          {selectedProject && (
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              className="fixed inset-0 z-[100] bg-black/80 backdrop-blur-md flex items-center justify-center p-4"
+              onClick={() => setSelectedProject(null)}
+            >
+              <motion.div
+                initial={{ opacity: 0, scale: 0.9, y: 40 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.9, y: 40 }}
+                transition={{ duration: 0.3 }}
+                onClick={(e) => e.stopPropagation()}
+                className="relative w-full max-w-5xl max-h-[90vh] overflow-y-auto glass rounded-3xl p-6 md:p-8"
+              >
+                <button
+                  onClick={() => setSelectedProject(null)}
+                  className="absolute top-5 right-5 w-10 h-10 rounded-full bg-gold-500/10 flex items-center justify-center hover:bg-gold-500/20 transition-all"
+                >
+                  <X className="w-5 h-5 text-gold-500" />
+                </button>
+
+                <div className="mb-8">
+                  <p className="text-gold-500 text-sm font-medium mb-2">
+                    {selectedProject.category}
+                  </p>
+
+                  <h3 className="text-3xl md:text-5xl font-display font-bold text-white mb-4">
+                    {selectedProject.title}
+                  </h3>
+
+                  <div className="flex flex-wrap gap-2 mb-6">
+                    {selectedProject.tags.map((tag: string) => (
+                      <span
+                        key={tag}
+                        className="px-3 py-1 rounded-full text-xs font-medium bg-gold-500/10 text-gold-500"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="grid md:grid-cols-3 gap-4">
+                    <div className="p-4 rounded-2xl bg-black/40 border border-gold-500/10">
+                      <p className="text-gold-500 text-sm font-medium mb-2">Challenge</p>
+                      <p className="text-gray-400 text-sm leading-relaxed">
+                        {selectedProject.challenge}
+                      </p>
+                    </div>
+
+                    <div className="p-4 rounded-2xl bg-black/40 border border-gold-500/10">
+                      <p className="text-gold-500 text-sm font-medium mb-2">Solution</p>
+                      <p className="text-gray-400 text-sm leading-relaxed">
+                        {selectedProject.solution}
+                      </p>
+                    </div>
+
+                    <div className="p-4 rounded-2xl bg-black/40 border border-gold-500/10">
+                      <p className="text-gold-500 text-sm font-medium mb-2">Results</p>
+                      <p className="text-white text-sm leading-relaxed font-medium">
+                        {selectedProject.results}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {selectedProject.gallery && selectedProject.gallery.length > 0 && (
+                  <div>
+                    <h4 className="text-2xl font-display font-bold text-white mb-6">
+                      Campaigns & Insights
+                    </h4>
+
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                      {selectedProject.gallery.map((image: string, index: number) => (
+                        <motion.div
+                          key={image}
+                          initial={{ opacity: 0, y: 20 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{ delay: index * 0.08 }}
+                          className="rounded-2xl overflow-hidden border border-gold-500/10 bg-black/40"
+                        >
+                          <img
+                            src={image}
+                            alt={`${selectedProject.title} campaign ${index + 1}`}
+                            className="w-full h-64 object-cover hover:scale-105 transition-transform duration-500"
+                          />
+                        </motion.div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </motion.div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
     </section>
   );
@@ -698,19 +897,22 @@ function SkillsSection() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
-  const skills = [
-    { name: 'Marketing Strategy', icon: Target },
-    { name: 'Content Marketing', icon: FileText },
-    { name: 'Meta Ads', icon: Megaphone },
-    { name: 'Google Ads', icon: BarChart2 },
-    { name: 'Branding', icon: Palette },
-    { name: 'Market Research', icon: BarChart3 },
-    { name: 'Copywriting', icon: PenTool },
-    { name: 'Marketing Analytics', icon: TrendingUp },
-    { name: 'Canva', icon: Monitor },
-    { name: 'Photoshop', icon: Camera },
-    { name: 'Premiere Pro', icon: Video },
-    { name: 'CapCut', icon: Scissors },
+const skills = [
+   { name: 'Marketing Strategy', icon: Target },
+   { name: 'Social Media Management', icon: Share2 },
+   { name: 'Content Creation', icon: FileText },
+   { name: 'Creative Direction', icon: Palette },
+   { name: 'Campaign Planning', icon: Megaphone },
+   { name: 'TikTok Growth', icon: TrendingUp },
+   { name: 'Personal Branding', icon: Users },
+   { name: 'Entertainment Marketing', icon: Star },
+   { name: 'Automotive Marketing', icon: BarChart3 },
+   { name: 'Copywriting', icon: PenTool },
+   { name: 'Marketing Analytics', icon: BarChart2 },
+   { name: 'Reels Strategy', icon: Video },
+   { name: 'Canva', icon: Monitor },
+   { name: 'Photoshop', icon: Camera },
+   { name: 'CapCut', icon: Scissors },
   ];
 
   return (
@@ -727,11 +929,11 @@ function SkillsSection() {
             Expertise
           </span>
           <h2 className="text-4xl md:text-5xl font-display font-bold mb-6">
-            <span className="text-white">Skills & </span>
+            <span className="text-white">Marketing Skills & </span>
             <span className="text-gold-500">Tools</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            A comprehensive toolkit for delivering exceptional marketing results.
+            A practical mix of strategy, content, analytics, and creative tools used to build brands, launch campaigns, and grow social media performance.
           </p>
         </motion.div>
 
@@ -768,25 +970,73 @@ function TestimonialsSection() {
   const [current, setCurrent] = useState(0);
 
   const testimonials = [
-    {
-      name: 'Ahmed Khalil',
-      role: 'Owner, Al Captain Cars',
-      content: 'Muhammad transformed our digital presence completely. His strategic approach to content and marketing helped us reach our target audience effectively. The results exceeded our expectations.',
-      rating: 5,
-    },
-    {
-      name: 'Sara Mansour',
-      role: 'Founder, Soul Cafe',
-      content: 'Working with Muhammad was a game-changer for our brand. He understood our vision perfectly and translated it into compelling content that resonates with our premium clientele.',
-      rating: 5,
-    },
-    {
-      name: 'Omar Hassan',
-      role: 'Manager, AGC Auto',
-      content: 'The lead generation campaigns Muhammad created delivered incredible ROI. His data-driven approach and attention to detail made all the difference in achieving our growth targets.',
-      rating: 5,
-    },
-  ];
+{
+   name: 'El Koptan Cars',
+   role: 'Automotive Showroom',
+   content: 'Muhammad helped us present the showroom in a much stronger way online. The content became clearer, more consistent, and closer to how we wanted customers to see El Koptan Cars.',
+   rating: 5,
+},
+{
+   name: 'Mostafa Fayed',
+   role: 'Owner, El Koptan Cars',
+   content: 'The personal branding work made a real difference. “Ehlam Ma’a El Koptan” Season 1 was a strong Ramadan 2025 idea and kept the brand visible throughout the month.',
+   rating: 5,
+},
+{
+   name: 'El Ghandour Auto',
+   role: 'Automotive Showroom',
+   content: 'One organic TikTok video reached 1.5M views in less than 24 hours, and the account grew from 420 to 12,500 followers without paid ads. That result changed the page completely.',
+   rating: 5,
+},
+{
+   name: 'AGC Auto',
+   role: 'Automotive Showroom',
+   content: 'AGC needed a full social media reset. The content became more organized, the cars were presented better, and the page started to look like a serious automotive brand.',
+   rating: 5,
+},
+{
+   name: 'Soul Cafe & Restaurant',
+   role: 'Premium Cafe Brand',
+   content: 'Soul’s content started to reflect the real feeling of the place. The visuals, captions, and direction made the brand look more premium and more recognizable.',
+   rating: 5,
+},
+{
+   name: 'Dekka Cafe & Restaurant',
+   role: 'Cafe & Restaurant',
+   content: 'Dekka’s page became cleaner, more active, and easier to recognize. The food, atmosphere, and restaurant experience were presented in a much more professional way.',
+   rating: 5,
+},
+{
+   name: 'RIO Cafe & Restaurant',
+   role: 'Cafe & Restaurant',
+   content: 'The food content became more commercial and attractive. Offers, desserts, drinks, and menu items started to appear in a way that made people actually stop and engage.',
+   rating: 5,
+},
+{
+   name: 'Warda Cafe & Restaurant',
+   role: 'Cafe & Restaurant',
+   content: 'Warda had no clear identity, and the page needed real rebuilding. The new visuals, live coverage, and cleaner audience growth pushed the insights up nearly 10x.',
+   rating: 5,
+},
+{
+   name: 'Mai ElKady',
+   role: 'Actress',
+   content: 'My scenes from “Seed El Aqarib” and “Raheel” were handled in a smarter way for social media. The content became more active, more organized, and stronger on TikTok.',
+   rating: 5,
+},
+{
+   name: 'Kiera Elsabah',
+   role: 'Actress',
+   content: 'My social media became much more balanced. Acting scenes, campaign reels, and personal content were posted with better timing and a clearer professional direction.',
+   rating: 5,
+},
+{
+   name: 'Tina Nasr',
+   role: 'TV Anchor & Presenter',
+   content: 'The Ramadan prank show gained stronger visibility and became part of the conversation on X. My content strategy became more organized, and the insights grew nearly 5x.',
+   rating: 5,
+},
+];
 
   const next = () => setCurrent((c) => (c + 1) % testimonials.length);
   const prev = () => setCurrent((c) => (c - 1 + testimonials.length) % testimonials.length);
@@ -890,26 +1140,26 @@ function ContactSection() {
     {
       icon: Phone,
       label: 'WhatsApp',
-      value: 'Available on WhatsApp',
-      href: 'https://wa.me/201234567890',
+      value: 'Start a conversation',
+      href: 'https://wa.me/201124724749',
     },
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      value: 'Connect on LinkedIn',
-      href: 'https://linkedin.com/in/muhammadreda',
+      value: 'Professional profile',
+      href: 'https://linkedin.com/in/muhammad-mahmoud-hrbp-hrm',
     },
     {
       icon: Instagram,
       label: 'Instagram',
       value: '@muhammadreda',
-      href: 'https://instagram.com/muhammadreda',
+      href: 'https://instagram.com/m.cesare1',
     },
     {
       icon: Mail,
       label: 'Email',
-      value: 'hello@muhammadreda.com',
-      href: 'mailto:hello@muhammadreda.com',
+      value: 'Send an inquiry',
+      href: 'mailto:muhammadreda007@gmail.com',
     },
   ];
 
@@ -927,14 +1177,14 @@ function ContactSection() {
           className="text-center mb-16"
         >
           <span className="inline-block px-4 py-2 rounded-full glass-gold text-gold-500 text-sm font-medium mb-6">
-            Get in Touch
+            GET IN TOUCH
           </span>
           <h2 className="text-4xl md:text-5xl font-display font-bold mb-6">
             <span className="text-white">Let&apos;s </span>
             <span className="text-gold-500">Connect</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            Ready to elevate your brand? I&apos;d love to hear about your project and discuss how we can achieve your marketing goals together.
+            Let’s build your next strong campaign. Whether you need a full social media strategy, content direction, campaign ideas, or a complete digital presence, I’m ready to help your brand look stronger and grow smarter.
           </p>
         </motion.div>
 
@@ -968,13 +1218,13 @@ function ContactSection() {
           className="mt-16 text-center"
         >
           <motion.a
-            href="mailto:hello@muhammadreda.com"
+            href="mailto:muhammadreda007@gmail.com"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="inline-flex items-center gap-3 px-8 py-4 bg-gold-500 text-black font-semibold rounded-full hover:bg-gold-400 transition-all group"
           >
             <Mail className="w-5 h-5" />
-            Send Me a Message
+            Let’s Work Together
             <ArrowUpRight className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
           </motion.a>
         </motion.div>
@@ -1001,7 +1251,7 @@ function Footer() {
 
           <div className="flex items-center gap-4">
             <a
-              href="https://linkedin.com/in/muhammadreda"
+              href="https://linkedin.com/in/muhammad-mahmoud-hrbp-hrm"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-full glass flex items-center justify-center hover:glass-gold transition-all"
@@ -1009,7 +1259,7 @@ function Footer() {
               <Linkedin className="w-5 h-5 text-gold-500" />
             </a>
             <a
-              href="https://instagram.com/muhammadreda"
+              href="https://instagram.com/m.cesare1"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-full glass flex items-center justify-center hover:glass-gold transition-all"
@@ -1017,7 +1267,7 @@ function Footer() {
               <Instagram className="w-5 h-5 text-gold-500" />
             </a>
             <a
-              href="mailto:hello@muhammadreda.com"
+              href="mailto:muhammadreda007@gmail.com"
               className="w-10 h-10 rounded-full glass flex items-center justify-center hover:glass-gold transition-all"
             >
               <Mail className="w-5 h-5 text-gold-500" />
