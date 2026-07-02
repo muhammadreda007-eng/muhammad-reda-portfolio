@@ -195,7 +195,7 @@ function HeroSection() {
             >
               <div className="w-full h-full rounded-full bg-black overflow-hidden">
                 <img
-                  src="/hero.png"
+                  src="/About1.png"
                   alt="Muhammad Reda - Marketing Specialist"
                   className="w-full h-full object-cover"
                 />
