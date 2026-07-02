@@ -195,7 +195,7 @@ function HeroSection() {
             >
               <div className="w-full h-full rounded-full bg-black overflow-hidden">
                 <img
-                  src="/profile.png"
+                  src="/hero.png"
                   alt="Muhammad Reda - Marketing Specialist"
                   className="w-full h-full object-cover"
                 />
@@ -356,7 +356,7 @@ function AboutSection() {
               >
                 <div className="w-full max-w-md mx-auto aspect-[4/5] rounded-3xl overflow-hidden glass p-2">
                   <img
-                    src="/about.png"
+                    src="/about1.png"
                     alt="Muhammad Reda - Marketing Specialist"
                     className="w-full h-full object-cover rounded-2xl"
                   />
